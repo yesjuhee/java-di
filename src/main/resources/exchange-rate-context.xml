@@ -5,10 +5,17 @@
        xsi:schemaLocation="http://www.springframework.org/schema/beans
         https://www.springframework.org/schema/beans/spring-beans.xsd">
 
+    <!--    <bean id="exchangeRateProvider"-->
+    <!--          class="exchangerate.decoupled.DaumExchangeRateProvider"/>-->
+
+    <!--    <bean id="exchangeRateRenderer"-->
+    <!--          class="exchangerate.decoupled.StandardOutputExchangeRateRenderer"-->
+    <!--          p:exchangeRateProvider-ref="exchangeRateProvider"/>-->
+
     <bean id="exchangeRateProvider"
-          class="exchangerate.decoupled.DaumExchangeRateProvider"/>
+          class="quest.DaumExchangeRateProvider"/>
 
     <bean id="exchangeRateRenderer"
-          class="exchangerate.decoupled.StandardOutputExchangeRateRenderer"
+          class="quest.StandardOutputExchangeRateRenderer"
           p:exchangeRateProvider-ref="exchangeRateProvider"/>
 </beans>
