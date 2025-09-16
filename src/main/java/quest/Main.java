@@ -3,9 +3,8 @@ package quest;
 public class Main {
 
     public static void main(String[] args) {
-        final ExchangeRateProvider provider = new StandardInputExchangeRateProvider();
-        final ExchangeRateRenderer renderer = new StandardOutputExchangeRateRenderer();
-        renderer.setExchangeRateProvider(provider);
+        final ExchangeRateSupportFactory factory = ExchangeRateSupportFactory.getInstance();
+        final ExchangeRateRenderer renderer = factory.getExchangeRateRenderer();
         renderer.render();
     }
 }
